@@ -21,8 +21,6 @@ A simple React application with a mocked login flow designed for practicing test
 - Returns to login screen
 - Resets all state
 
-## Getting Started
-
 ### Install dependencies
 ```bash
 npm install
